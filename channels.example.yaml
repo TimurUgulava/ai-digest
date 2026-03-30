@@ -1,0 +1,5 @@
+# List of Telegram channels to include in the digest.
+# Use @username for public channels or numeric ID for private ones.
+channels:
+  - "@neurozeh"       # Нейроцех
+  - "@dzenopulse"     # Тимур Угулава

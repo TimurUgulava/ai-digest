@@ -1,0 +1,14 @@
+[Unit]
+Description=AI Digest — daily channel summary
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=YOUR_USER
+WorkingDirectory=/home/YOUR_USER/ai-digest
+ExecStart=/home/YOUR_USER/ai-digest/.venv/bin/python -m ai_digest
+Environment=PATH=/home/YOUR_USER/.local/bin:/usr/local/bin:/usr/bin
+
+[Install]
+WantedBy=multi-user.target
